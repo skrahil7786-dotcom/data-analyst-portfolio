@@ -1,1 +1,1 @@
-﻿# Power BI & Excel Practice (DAX, dashboards, spreadsheets)
+﻿# Power BI & Excel Practice & Dashboards

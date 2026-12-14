@@ -1,1 +1,1 @@
-﻿# Python Practice & Scripts (pandas, NumPy, Matplotlib, Seaborn)
+﻿# Python Practice & Projects (pandas, NumPy, Matplotlib, Seaborn)
